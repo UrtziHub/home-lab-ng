@@ -1,0 +1,20 @@
+import { Routes } from '@angular/router';
+
+export const routes: Routes = [
+  {
+    path: '',
+    title: 'Inicio · mi-app-angular',
+    loadComponent: () => import('./pages/home').then((m) => m.Home),
+  },
+  {
+    path: 'contador',
+    title: 'Contador · mi-app-angular',
+    loadComponent: () => import('./pages/counter').then((m) => m.Counter),
+  },
+  {
+    path: 'acerca',
+    title: 'Acerca de · mi-app-angular',
+    loadComponent: () => import('./pages/about').then((m) => m.About),
+  },
+  { path: '**', redirectTo: '' },
+];
