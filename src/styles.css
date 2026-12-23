@@ -165,3 +165,45 @@ ul {
 ::view-transition-new(root) {
   animation-duration: 180ms;
 }
+
+.env-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  padding: 0.35rem 1rem;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.env-strip.dev {
+  background: #2e7d32;
+}
+
+.env-strip.prod {
+  background: #0b5394;
+}
+
+.env-badge {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  vertical-align: middle;
+}
+
+.env-badge.dev {
+  background: #2e7d32;
+}
+
+.env-badge.prod {
+  background: #0b5394;
+}
