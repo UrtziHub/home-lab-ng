@@ -12,6 +12,11 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/counter').then((m) => m.Counter),
   },
   {
+    path: 'archivos',
+    title: 'Archivos · mi-app-angular',
+    loadComponent: () => import('./pages/archivos').then((m) => m.Archivos),
+  },
+  {
     path: 'acerca',
     title: 'Acerca de · mi-app-angular',
     loadComponent: () => import('./pages/about').then((m) => m.About),

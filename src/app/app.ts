@@ -18,6 +18,7 @@ import { environment } from '../environments/environment';
       <nav>
         <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
         <a routerLink="/contador" routerLinkActive="active">Contador</a>
+        <a routerLink="/archivos" routerLinkActive="active">Archivos</a>
         <a routerLink="/acerca" routerLinkActive="active">Acerca de</a>
         <a routerLink="/despliegue" routerLinkActive="active">Despliegue</a>
       </nav>
