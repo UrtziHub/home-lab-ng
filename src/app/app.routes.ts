@@ -16,5 +16,10 @@ export const routes: Routes = [
     title: 'Acerca de · mi-app-angular',
     loadComponent: () => import('./pages/about').then((m) => m.About),
   },
+  {
+    path: 'despliegue',
+    title: 'Despliegue · mi-app-angular',
+    loadComponent: () => import('./pages/deploy').then((m) => m.Deploy),
+  },
   { path: '**', redirectTo: '' },
 ];

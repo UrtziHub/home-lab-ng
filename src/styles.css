@@ -207,3 +207,65 @@ ul {
 .env-badge.prod {
   background: #0b5394;
 }
+
+.deploy-card {
+  text-align: left;
+}
+
+.deploy-creds {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1.2rem 0;
+}
+
+.deploy-creds label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1 1 200px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.deploy-creds input {
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.deploy-card .actions {
+  justify-content: flex-start;
+  margin-top: 1.2rem;
+}
+
+.deploy-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+
+.deploy-links a {
+  color: var(--accent);
+}
+
+.deploy-log {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #111;
+  color: #e6e6e6;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.deploy-log.error {
+  border: 1px solid #c62828;
+}
