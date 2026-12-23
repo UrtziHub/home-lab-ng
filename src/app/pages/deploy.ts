@@ -95,7 +95,7 @@ export class Deploy {
 
     try {
       const auth = btoa(`${this.user()}:${this.password()}`);
-      const r = await fetch(`/panel/deploy?env=${e.id}`, {
+      const r = await fetch(`/deploy-api/deploy?env=${e.id}`, {
         method: 'POST',
         headers: {
           Authorization: 'Basic ' + auth,
